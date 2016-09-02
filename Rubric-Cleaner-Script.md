@@ -1,0 +1,1 @@
+sed commands to clean namespace references if necessary. Most NASA cases do not require this script to be run. The general pattern is "/dialectcode:" where dialect code is the cw:code of the dialect the rubric is in.
